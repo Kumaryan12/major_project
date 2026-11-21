@@ -1,0 +1,585 @@
+{
+  "prepared": "2026-11-22",
+  "evidence_through": "2026-11-19",
+  "evidence_commit": "e2ab437d",
+  "investigations": 55,
+  "tables": 75,
+  "figures": 11,
+  "sources": {
+    "docs/CODEX_HANDOFF.md": {
+      "id": 1,
+      "sha256": "cd3a281cdfdc04c39c44c9f69d5180f3314cd86be5dbe5260f78a3a33603c4a3",
+      "title": "Start here: project handoff for a new collaborator and Codex"
+    },
+    "docs/implementation_presentation_notes.md": {
+      "id": 2,
+      "sha256": "4bc4e6a4098257797c1a317d9e2eb3a66702854a638947204ddc617677db9a42",
+      "title": "Implementation presentation speaking notes"
+    },
+    "docs/patient_independent_research_audit.md": {
+      "id": 3,
+      "sha256": "e34e6e938822904d492eab8a03dddb1b9c637fd04b6b00c73a9407f37b450a4b",
+      "title": "Can measured Frank VCG localize infarction in an unseen patient?"
+    },
+    "results/model_error_comparison_v1/REPORT.md": {
+      "id": 4,
+      "sha256": "fb9d10fbc35c286e201b048e005e51be15b913a16f4c12f94adf735930199ca7",
+      "title": "Saved convolution and waveform prediction comparison"
+    },
+    "results/index_recording_audit_v1/REPORT.md": {
+      "id": 5,
+      "sha256": "18936dd655a7d0925a3e4758dd859e1baa4f7227cca4b00df2bdb5bf50cca9c5",
+      "title": "Earliest-recording sensitivity for the frozen measured-XYZ ResNet"
+    },
+    "AGENTS.md": {
+      "id": 6,
+      "sha256": "ac682b813efbbbca81444a58090fc0837048f5c823b5ce486621218fdfed05f6",
+      "title": "Project instructions for coding agents"
+    },
+    "src/mi_localization/external.py": {
+      "id": 7,
+      "sha256": "a926a837dd7344b6109cc22b655d7dd34b3f2784d2b025dd8e48bbeff7d9c979",
+      "title": "Kors regression ECG -> XYZ coefficients, in ECG_LEADS order."
+    },
+    "docs/EXTERNAL_DATA_SHORTLIST.md": {
+      "id": 8,
+      "sha256": "52482619ac413babbd13148df251a09ec3173ac2e291a6b930b1b1867c6b5610",
+      "title": "External data shortlist for measured VCG infarct localization"
+    },
+    "RESULTS.md": {
+      "id": 9,
+      "sha256": "127154e9d7757f0fab1c413a3acfad28201a6efbbb823116b6c8c00f9b8b29de",
+      "title": "Reproduction results"
+    },
+    "BENCHMARK_RESULTS.md": {
+      "id": 10,
+      "sha256": "371cfaaa064343d47c4a4a86f4c470b582cf751dfe5762b87a1cba7890267097",
+      "title": "Leakage-free patient benchmark"
+    },
+    "ABLATION_RESULTS.md": {
+      "id": 11,
+      "sha256": "649f9026eb8c8cc2b78242ab736a44d90e37e9572475e350ab4ac692409d1209",
+      "title": "Patient-independent representation study"
+    },
+    "EXTERNAL_RESULTS.md": {
+      "id": 12,
+      "sha256": "d1895e14d403f3e39b23e90b424c723c95e641b2b230bb09d126e8e01e05d34f",
+      "title": "Locked external validation: PTB to PTB-XL"
+    },
+    "DOMAIN_SHIFT_RESULTS.md": {
+      "id": 13,
+      "sha256": "4ea5db87f9bb6eea19eb2a6d6da43344a3631e6e57a5faff6986e07e2356f03d",
+      "title": "Paired PTB acquisition-domain investigation"
+    },
+    "configs/patient_folds.csv": {
+      "id": 14,
+      "sha256": "aa5aae028595064c761c91713acd4408d13b9b9106da26292f8fa982ea43d625",
+      "title": "configs/patient_folds.csv"
+    },
+    "src/mi_localization/benchmark.py": {
+      "id": 15,
+      "sha256": "8f1bb5168adfadec6e60e68cb256cf7dad240d3f7d6bb35fa54b47876f312589",
+      "title": "src/mi_localization/benchmark.py"
+    },
+    "docs/residual_seed_ensemble_plan.md": {
+      "id": 16,
+      "sha256": "320131a1afdebadf537a17c6b6986580adfee0ea218c6fa2c6a3ed4acfa07f10",
+      "title": "Uniform seed ensembles after residual-context evaluation"
+    },
+    "docs/frozen_patient_readout_plan.md": {
+      "id": 17,
+      "sha256": "b5ebb5407e194dc13bb25f439ee322db49024b465ae8325756a58d6079455fd2",
+      "title": "Frozen ResNet patient readouts before and after compression"
+    },
+    "src/mi_localization/neural.py": {
+      "id": 18,
+      "sha256": "7aa44cba432693dca59ccb2587d1f3bd2c5cee195ed74c4259c456de1fa56f97",
+      "title": "src/mi_localization/neural.py"
+    },
+    "configs/neural_vcg.yaml": {
+      "id": 19,
+      "sha256": "e0f70e8b57308b4a7bb66295d3eed125fc8d4ec850d6d90ef76793ad412822ca",
+      "title": "configs/neural_vcg.yaml"
+    },
+    "docs/tensor_feature_design_plan.md": {
+      "id": 20,
+      "sha256": "620de6ffa2444456b3edf8e312f013109174f6b2a462831f85771e851e914a8f",
+      "title": "Tensor construction before final model training"
+    },
+    "docs/rocket_vcg_plan.md": {
+      "id": 21,
+      "sha256": "be0bfdc1435f63cf1763591dcf07b9d112ae91cbbd5bb43294f8252a372555db",
+      "title": "Bounded random-convolution VCG feature study"
+    },
+    "docs/learned_distribution_plan.md": {
+      "id": 22,
+      "sha256": "9a159042dc17f7f7883865524fc8c82d0e243c200553aabbfc719626640b45da",
+      "title": "Frozen learned morphology distributions with an intact baseline"
+    },
+    "results/neural_vcg_v1/complete/REPORT.md": {
+      "id": 23,
+      "sha256": "a24fe1898128474a8a9fdd20d0b4c43c08a876c5bd7da09803ccdcf52914df0c",
+      "title": "VCG neural development results"
+    },
+    "results/neural_repeat_v1/REPORT.md": {
+      "id": 24,
+      "sha256": "74c9a784fceb33f0df23f2dcdee27cf12d0aee08126fcbaf6c2a29dd503879d8",
+      "title": "VCG ResNet training-seed repeatability"
+    },
+    "results/neural_patient_tensor_v1/complete/REPORT.md": {
+      "id": 25,
+      "sha256": "ca60b7822bf5b782bc9f8d95bc6b2dcf8cb893bdfa9ee1fe634dbe6897e4c81e",
+      "title": "Patient-level multi-scale tensor results"
+    },
+    "docs/modern_architecture_roadmap.md": {
+      "id": 26,
+      "sha256": "6eaf0f234a4a6a99796e0f4340faf11262c8d046a57e77ef7f99f67859e4ac72",
+      "title": "Modern architectures for the next VCG experiments"
+    },
+    "results/neural_contrastive_v1/complete/REPORT.md": {
+      "id": 27,
+      "sha256": "833421f1cb31f443ce33aa372316b990e0a2f7edff395a04ed7d7da6f5706e2d",
+      "title": "Cross-patient contrastive VCG: matched experiment"
+    },
+    "results/neural_contrastive_diverse_v1/complete/REPORT.md": {
+      "id": 28,
+      "sha256": "40c08d7c795c464259c5ae85e6524a61a740858248b0be3013ce28455f42a792",
+      "title": "Cross-patient contrastive VCG: matched experiment"
+    },
+    "results/neural_preprocessing_v1/complete/REPORT.md": {
+      "id": 29,
+      "sha256": "b4b881131c7a923ceecb5286eeea3abef93428ee73b2f84588d19d91542aabba",
+      "title": "Raw versus denoised VCG: matched waveform experiment"
+    },
+    "results/neural_context_v1/complete/REPORT.md": {
+      "id": 30,
+      "sha256": "2a9ce5fb1d998a3d22db2d0ec093ddc7f67386c2e933a6e99f6de5cbb347e115",
+      "title": "Short versus longer-context denoised VCG"
+    },
+    "results/neural_regularization_v1/complete/REPORT.md": {
+      "id": 31,
+      "sha256": "b9f67614af06f9c564c4583f83c5054c5decbf9f0e4d26f64f23f0d3137632a9",
+      "title": "Bounded regularization and augmentation: nested patient selection"
+    },
+    "results/neural_territory_v1/complete/REPORT.md": {
+      "id": 32,
+      "sha256": "37034496c9dc1a05f5099748975134194513e61c132d3c64a3929b40bcad6651",
+      "title": "Shared-label auxiliary supervision: VCG-only"
+    },
+    "results/tensor_features_v1/bank_audit/REPORT.md": {
+      "id": 33,
+      "sha256": "f8b502e7f73f83ed871fcb373d6fd45eb844f303fab5c5591687fa3271f06041",
+      "title": "Tensor construction audit"
+    },
+    "docs/record_tensor_quality_plan.md": {
+      "id": 34,
+      "sha256": "8a62a13dde3eb2e2401f3dc36a46c1a44e0137fffcb6606f036609b76185e9c5",
+      "title": "Data fidelity and within-record tensor exploration"
+    },
+    "results/tensor_features_v1/screen/REPORT.md": {
+      "id": 35,
+      "sha256": "fc7e44418c2246c9d91ba8a60ffb3ce47af9b6d9100de42ab2a73631c9f8c36b",
+      "title": "Tensor feature design screen"
+    },
+    "results/tensor_refinement_v1/complete/REPORT.md": {
+      "id": 36,
+      "sha256": "f4b4e3f1c53403514d096f472d41e99cf3afeed29c26c449853a6a3526f07d2b",
+      "title": "Tensor refinement: nested final classifier results"
+    },
+    "results/feature_stability_v1/complete/REPORT.md": {
+      "id": 37,
+      "sha256": "1ca676f492eac06a0fc29654d432302262f4bd48fea61d55aacbcb23051615a9",
+      "title": "Feature consensus: completed patient evaluation"
+    },
+    "results/tabpfn_v2_v1/complete/REPORT.md": {
+      "id": 38,
+      "sha256": "abd55d0a706586331d3f0c7760f1f03e0f36991c09f3222fcab3f2b771025d66",
+      "title": "TabPFN-v2 on tensor-derived VCG features"
+    },
+    "results/relational_vcg_v1/complete/REPORT.md": {
+      "id": 39,
+      "sha256": "618c7b894d342299dee21fb55c61fc67ce7d4a987b6f097b8eab62cf81228010",
+      "title": "VCG relational tensor development: completed results"
+    },
+    "docs/relational_vcg_plan.md": {
+      "id": 40,
+      "sha256": "b30e0605f99f0bfe756d05885a9b0a3b905e0c0c3da0fb171b394152f506b38b",
+      "title": "VCG-first relational tensor development"
+    },
+    "results/neural_geometry_v1/complete/REPORT.md": {
+      "id": 41,
+      "sha256": "502f9b30b0ed178d0aa3661dd0ba82d54c637ac592b22e60dc083225e34c3f14",
+      "title": "VCG phase geometry: patient-level feature screen"
+    },
+    "results/neural_geometry_v1/boundary_audit/REPORT.md": {
+      "id": 42,
+      "sha256": "ba29cb43af158c8bc58ef9879bd8d4b63a52afe96fa54ef7bec2eee4f7c02d99",
+      "title": "VCG-only automatic boundary and geometry audit"
+    },
+    "results/deviation_vcg_v1/complete/REPORT.md": {
+      "id": 43,
+      "sha256": "203b66db846a9192cd567324ba7d0d16a4301cfd33556318dcb62b2ae27328f9",
+      "title": "Healthy-reference VCG deviation study"
+    },
+    "results/signature_vcg_v1/complete/REPORT.md": {
+      "id": 44,
+      "sha256": "0bb720e13833e7c7ede4eec56081b61f351431d705c4428e14017c54d2ef8c10",
+      "title": "Ordered VCG path-signature feature comparison"
+    },
+    "results/neural_chronological_lengths_v1/complete/REPORT.md": {
+      "id": 45,
+      "sha256": "5e063f42bfa011bae2e3507ef3c68aee95af23ec850d803142854feeb52ca66f",
+      "title": "Patient-nested consecutive-beat length comparison"
+    },
+    "results/neural_chronological_diagnostics_v1/REPORT.md": {
+      "id": 46,
+      "sha256": "0b3d7ec9088c77c4ccb75906a7f2dcfab554bbcb83509693fbbf11f8fda5361a",
+      "title": "ResNet versus consecutive-beat diagnostics"
+    },
+    "results/neural_residual_context_v1/complete/REPORT.md": {
+      "id": 47,
+      "sha256": "34458e66bb84d58ee3c20a6f9986c9bcf866e7d4da249f4c85c6d55c5244bb22",
+      "title": "Direct beat morphology plus gated context"
+    },
+    "results/neural_residual_seed_ensemble_v1/complete/REPORT.md": {
+      "id": 48,
+      "sha256": "14d2b29363e21b6c18706e0d7c19769df2e38edfc1c3edc1fcca2f1f1165bff8",
+      "title": "Uniform seed ensembles of direct-beat/context models"
+    },
+    "results/neural_tensor_fusion_v1/complete/REPORT.md": {
+      "id": 49,
+      "sha256": "64cd4bf9c69d7d4be2f5c46909f03b501972f1532c1f0b2cba6a159617336fdc",
+      "title": "Patient-nested neural\u2013tensor probability fusion"
+    },
+    "results/neural_staged_context_v1/complete/REPORT.md": {
+      "id": 50,
+      "sha256": "a103e0691e5baa80977315de1a7113f3baf01c0c9f73c2a82beb70c4fb177b3f",
+      "title": "Staged morphology and frozen-context learning"
+    },
+    "results/rocket_vcg_v1/complete/REPORT.md": {
+      "id": 51,
+      "sha256": "1d47b14c01dae2755e7e714de5b4aa295233c197048460057af5573af44469a0",
+      "title": "Bounded random-convolution VCG feature results"
+    },
+    "results/rocket_tabpfn_v1/complete/REPORT.md": {
+      "id": 52,
+      "sha256": "230b0b515abbeccbde9bb8b58a4716f5a93b30c0a16c0ba01283a4c9347b859b",
+      "title": "Feature-selected convolutional ridge versus local TabPFN"
+    },
+    "results/distribution_pooling_v1/complete/REPORT.md": {
+      "id": 53,
+      "sha256": "8e7ec68df65f78439d4ae240302f48fdcd9c45690596d6a87dd67cb743d4dccc",
+      "title": "Measured-VCG beat-distribution pooling"
+    },
+    "results/convolution_distribution_v1/complete/REPORT.md": {
+      "id": 54,
+      "sha256": "dd68d5c1c84669a4c3fc9bcf8d1185f31892dc8deda79688becc0d6c46290d9c",
+      "title": "Intact-base all-beat convolution distributions"
+    },
+    "results/distribution_kernel_v1/complete/REPORT.md": {
+      "id": 55,
+      "sha256": "3f6f20003cd052d80d1cfcdba1426edbd21d98982984478a5b27ec5bd1143d74",
+      "title": "Linear and nonlinear distribution readouts"
+    },
+    "docs/distribution_kernel_findings.md": {
+      "id": 56,
+      "sha256": "ee9f22a302fee88ba37c5ef27ef9d7adeef31da1062a7ee99bfccabc31690e8a",
+      "title": "Completed paired linear/nonlinear kernel readouts"
+    },
+    "results/learned_distribution_v1/complete/REPORT.md": {
+      "id": 57,
+      "sha256": "dcaee8a036eaa4377ebe2d527d2ba01d46d7691c505fc6948a2f165ca3cb8dd0",
+      "title": "Frozen learned morphology distributions"
+    },
+    "results/distribution_score_correction_v1/complete/REPORT.md": {
+      "id": 58,
+      "sha256": "1898df4208a568a8b693f4025214003d0dd7673d1dd3897767839a3a365e49b4",
+      "title": "Frozen baseline score correction"
+    },
+    "results/neural_transfer_v1/complete/REPORT.md": {
+      "id": 59,
+      "sha256": "b73141c2f64f30255e3dd1402468c8f3490e232de7e699f012d98a6666f45b65",
+      "title": "Exploratory masked-encoder transfer to measured VCG"
+    },
+    "results/neural_source_pretraining_v1/pilot/REPORT.md": {
+      "id": 60,
+      "sha256": "0c0e84cecdc653836489b2d52cc01cd3037d57c856f20e1212013935a5aca934",
+      "title": "Source-only masked-XYZ pretraining pilot"
+    },
+    "results/supervised_source_pilot_v1/REPORT.md": {
+      "id": 61,
+      "sha256": "be25c13074b39d4747995287ab3b39342bede7bc49be181e6243a6812d9ba877",
+      "title": "Supervised native-annotation source pilot"
+    },
+    "results/supervised_source_audit_v1/REPORT.md": {
+      "id": 62,
+      "sha256": "7feeeb06790c740b796567a0cc0a20e35007482639e0e7bca7f78a029b9bce76",
+      "title": "PTB-XL supervised-source feasibility audit"
+    },
+    "results/supervised_source_overlap_v1/REPORT.md": {
+      "id": 63,
+      "sha256": "7e32d68df81f1005e1dbc00b8757960cc70c725b6da4144ae75b70ab041e0b8b",
+      "title": "Expanded supervised-source recording-overlap audit"
+    },
+    "results/neural_supervised_transfer_v1/complete/REPORT.md": {
+      "id": 64,
+      "sha256": "4ea2e40dbc02b6b33932322ff333ebc43e5a09533c2de3a18a896f6dc4a3d151",
+      "title": "Matched supervised-source transfer to measured Frank VCG"
+    },
+    "results/neural_vcg_native_pretraining_v1/complete/REPORT.md": {
+      "id": 65,
+      "sha256": "4d8fe4cd95aea3e3803d8866b178e4b6585cee3f4f346226d8f94290e8ba7885",
+      "title": "Native measured XYZ pretraining"
+    },
+    "results/ptb_native_expansion_v1/REPORT.md": {
+      "id": 66,
+      "sha256": "de7197c4d36708c6d2229f2cadc2ee4f24b5137892b64a9d75cf36bf58161e9b",
+      "title": "Native measured VCG source audit"
+    },
+    "results/neural_vcg_ecg_bridge_v1/complete/REPORT.md": {
+      "id": 67,
+      "sha256": "270f0b3aa7c17e1c013dd1e2f4e7de93529d76f5fa1ae8901287136cfc45c580",
+      "title": "Paired ECG-assisted training with XYZ-only inference"
+    },
+    "docs/vcg_pretraining_pilots_findings.md": {
+      "id": 68,
+      "sha256": "87f36067060302c421e4d049c204617d7a2f79ecd326f6c0d7b8ae5ffae81859",
+      "title": "More measured VCG patients and paired ECG training results"
+    },
+    "results/neural_paired_ecg_v1/complete/REPORT.md": {
+      "id": 69,
+      "sha256": "200b8d9d085289086c57c99f414d2ff998cad61c0ff181c1abc94f749831a3a4",
+      "title": "Measured ECG + VCG extension: low-rank fusion"
+    },
+    "results/neural_acs_artery_transfer_v1/complete/REPORT.md": {
+      "id": 70,
+      "sha256": "aaf7e6dd1eaccb33ff3dfea06c5f71ca95d314b90ff624d48e139d0093d7e3db",
+      "title": "ACS-ECG artery-supervised transfer to measured Frank XYZ"
+    },
+    "docs/acs_artery_transfer_plan.md": {
+      "id": 71,
+      "sha256": "eb9940f885d8ad81f559bdca869d1cf2e0fda58ad549eacb0081d54abb7b54ce",
+      "title": "ACS-ECG artery-supervised transfer to measured XYZ"
+    },
+    "results/neural_staffiii_pair_transfer_v1/complete/REPORT.md": {
+      "id": 72,
+      "sha256": "a530fe69f384626f0faccf9d94f412fa81674961272518ef03943ac16c6dbad8",
+      "title": "Paired STAFF III source transfer to measured Frank XYZ"
+    },
+    "docs/staffiii_pair_transfer_plan.md": {
+      "id": 73,
+      "sha256": "1713923438f03f885a693c67697a5d16451f09931516093c8ec207c34d72376b",
+      "title": "Paired STAFF III source transfer"
+    },
+    "results/neural_native_partial_labels_v1/complete/REPORT.md": {
+      "id": 74,
+      "sha256": "6613b86271b0a079dbf1704b30b9aeb5d7b7d51712977764724f584cda0b3198",
+      "title": "Native measured XYZ with partial region mentions"
+    },
+    "results/subtype_graph_v1/complete/REPORT.md": {
+      "id": 75,
+      "sha256": "f9b4bdd87e3ab70b4d3d7c2d088c5c8ada4b1f5267f71bd9be9948caac745e7d",
+      "title": "Subtype graph regularization"
+    },
+    "results/local_timing_audit_v1/REPORT.md": {
+      "id": 76,
+      "sha256": "73fd62b116a059c8c6d57f8a88958ffac29ce79a5081c2c15871d4c42801874f",
+      "title": "Local timing feasibility in measured XYZ"
+    },
+    "docs/local_timing_audit_findings.md": {
+      "id": 77,
+      "sha256": "2fdb001e7536ff7d8cff0fec5340ab604e4e6b700e1a01e6c53ef5977263658c",
+      "title": "Idea 2 local timing audit findings"
+    },
+    "results/lag_direction_tensor_v1/complete/REPORT.md": {
+      "id": 78,
+      "sha256": "6c48e64dba0feb9efbd24c3bc8ea14c51f98d50254b1f09e45fad7f9ce0efaa8",
+      "title": "Within-beat lead direction tensor results"
+    },
+    "results/neural_patient_probability_loss_v1/complete/REPORT.md": {
+      "id": 79,
+      "sha256": "4086ddeb71d41d2dee19879d465aad8b3efa6753e735c886201a8b3a1b34d6ea",
+      "title": "Beat and patient probability loss on measured XYZ"
+    },
+    "results/r_relative_convolution_v1/complete/REPORT.md": {
+      "id": 80,
+      "sha256": "7745ea3b102eb08882c404f514aa25fbf7784d2091db8d78d3218b4711af8f97",
+      "title": "R-relative convolution pooling on measured XYZ"
+    },
+    "results/probabilistic_subtype_v1/complete/REPORT.md": {
+      "id": 81,
+      "sha256": "e7544b8d40fb5e29d9c73878eff6324dd4ac8c5ab3eeee3b57979e5b0e9c5bef",
+      "title": "Probabilistic MI subtype readout on measured XYZ"
+    },
+    "results/matched_recording_beats_v1/REPORT.md": {
+      "id": 82,
+      "sha256": "3255669dbffa3794918bd60179e939bd04767575bf7378a724be2569dd1374bf",
+      "title": "Measured-XYZ localization with matched beat counts"
+    },
+    "results/paired_recording_quality_v1/REPORT.md": {
+      "id": 83,
+      "sha256": "b6a73ed0b9c5d9c82e74258862141b4723c43eb42c548ce2bd220468769cc14e",
+      "title": "Paired measured-XYZ signal quality and timing audit"
+    },
+    "results/neural_later_recording_distillation_v1/complete/REPORT.md": {
+      "id": 84,
+      "sha256": "f2441ad6dccb0f19ea29acc0795b188e26e5cc0f8d927e289990e9c88cae6955",
+      "title": "Later-recording distillation for earliest-record VCG"
+    },
+    "results/neural_earliest_training_duration_v1/complete/REPORT.md": {
+      "id": 85,
+      "sha256": "ca4ba7a025d68d465c59df3d3612c18d6ad7dc6c0e2871a1ce01bb6847f27747",
+      "title": "Earliest-record measured-XYZ training duration"
+    },
+    "results/earliest_record_convolution_v1/complete/REPORT.md": {
+      "id": 86,
+      "sha256": "f6c4213bff79ab1ae4d5b57989a9c68dcde4fc6faf4ade3f42cc917284e9f5cb",
+      "title": "Convolution features on earliest-record measured XYZ"
+    },
+    "results/frozen_patient_readout_v1/complete/REPORT.md": {
+      "id": 87,
+      "sha256": "153225feec13e9d8c7891180883d9c89de522fcd1307115cdf9fba4cb4238ee7",
+      "title": "Frozen patient readouts before and after ResNet compression"
+    },
+    "results/frozen_distance_readout_v1/complete/REPORT.md": {
+      "id": 88,
+      "sha256": "97b912bc96c9bc0587c08f878c05b3badc7a536471b4bac7221145fb22b4289e",
+      "title": "Frozen64 ridge and shared-covariance distance readouts"
+    },
+    "docs/frozen_distance_readout_findings.md": {
+      "id": 89,
+      "sha256": "aa86c30cbe2e38ace872b5ed2a49b8ba2177d339375a86416145206c32db0bd7",
+      "title": "Frozen64 distance readout findings"
+    },
+    "docs/path_to_080_macro_f1.md": {
+      "id": 90,
+      "sha256": "587c3cf1d8c07c169c036f194c36ad69a567b65612fde6ac89ec0211a6b78aaa",
+      "title": "Research plan for 0.80\u20130.90 patient macro F1"
+    },
+    "results/neural_learning_curve_v1/complete/REPORT.md": {
+      "id": 91,
+      "sha256": "04515b223f70fbcae5029be7f57d15fb4248f24dafec4b6782b003efdf5621fc",
+      "title": "Patient-training-size sensitivity"
+    },
+    "docs/open_dataset_review_20261119.md": {
+      "id": 92,
+      "sha256": "871299196ea6062743acb98007d92e48da1ac41ef04745e9190d43a755cadc78",
+      "title": "Open datasets that could support the measured-VCG project"
+    },
+    "results/open_dataset_screen_20261119/sph_metadata_summary.json": {
+      "id": 93,
+      "sha256": "57133c0fcc9889a1a024dd2d32d19bfcc4c6c700bef39421c39f8b06daee083e",
+      "title": "results/open_dataset_screen_20261119/sph_metadata_summary.json"
+    },
+    "docs/data_acquisition_action_plan_20261119.md": {
+      "id": 94,
+      "sha256": "3274ec8a7cac52d441c3c5f6234449c503cc57915ed106b2136a2c48a0981781",
+      "title": "Acquiring additional MI localization data"
+    },
+    "docs/measured_vcg_partner_cohort.md": {
+      "id": 95,
+      "sha256": "74ad8cafbd30925db88bc32f82dcb438987100cd15a4a678c1cfc1725b7e3924",
+      "title": "Independent measured Frank VCG cohort"
+    },
+    "docs/measured_vcg_data_acquisition.md": {
+      "id": 96,
+      "sha256": "6813d880d76dcce0b91ea57cbb39f2a0c4779b1f048aa795297726556e5d6c4a",
+      "title": "Measured-VCG data acquisition status"
+    },
+    "docs/WINDOWS_SETUP.md": {
+      "id": 97,
+      "sha256": "598fd4618788510bb44a217e5bf8b2c97894da29bcbfd0234acf0e53ef513a7f",
+      "title": "Windows collaborator setup"
+    },
+    "docs/RESEARCH_BACKLOG.md": {
+      "id": 98,
+      "sha256": "26d394871b5b30e4404f0069470c29e0f34162bcd6874840d176c839495f4dc7",
+      "title": "VCG research backlog"
+    }
+  },
+  "chapter_pages": {
+    "1  Executive assessment": 3,
+    "2  Scope and evidence date": 4,
+    "3  Project question and clinical label scope": 5,
+    "4  The paper implementation and the October baseline": 6,
+    "5  Evaluation and mathematical definitions": 9,
+    "6  Implementation architecture and representation principles": 12,
+    "7  Waveform learning and patient representations": 14,
+    "8  Tensor construction and engineered feature studies": 22,
+    "9  Chronology residual context and prediction combinations": 32,
+    "10  Random convolutions and distributions of beats": 39,
+    "11  New supervision and acquisition transfer": 47,
+    "12  Subtype supervision timing and classifier alternatives": 54,
+    "13  Recording choice and the earliest examination endpoint": 60,
+    "14  Cross study interpretation of the current results": 74,
+    "15  Additional datasets and the data acquisition plan": 79,
+    "16  Engineering verification and reproducibility": 82,
+    "17  Proposed next research stages": 84,
+    "18  Final assessment": 86,
+    "19  Appendix A  Reading the implementation and reproducing a result": 87,
+    "20  Appendix B  Full investigation register": 88,
+    "21  Appendix C  Glossary": 90,
+    "22  Appendix D  Literature and dataset references": 92,
+    "23  Appendix E  Project evidence and source custody": 94
+  },
+  "study_pages": {
+    "study1": 14,
+    "study2": 15,
+    "study3": 15,
+    "study4": 16,
+    "study5": 17,
+    "study6": 18,
+    "study7": 19,
+    "study8": 20,
+    "study9": 21,
+    "study10": 22,
+    "study11": 23,
+    "study12": 23,
+    "study13": 24,
+    "study14": 25,
+    "study15": 26,
+    "study16": 27,
+    "study17": 28,
+    "study18": 30,
+    "study19": 32,
+    "study20": 33,
+    "study21": 34,
+    "study22": 36,
+    "study23": 36,
+    "study24": 37,
+    "study25": 39,
+    "study26": 40,
+    "study27": 41,
+    "study28": 42,
+    "study29": 43,
+    "study30": 44,
+    "study31": 45,
+    "study32": 47,
+    "study33": 47,
+    "study34": 48,
+    "study35": 49,
+    "study36": 50,
+    "study37": 51,
+    "study38": 51,
+    "study39": 52,
+    "study40": 54,
+    "study41": 55,
+    "study42": 55,
+    "study43": 56,
+    "study44": 57,
+    "study45": 58,
+    "study46": 58,
+    "study47": 60,
+    "study48": 61,
+    "study49": 63,
+    "study50": 64,
+    "study51": 66,
+    "study52": 67,
+    "study53": 68,
+    "study54": 69,
+    "study55": 71
+  },
+  "pages": 103,
+  "output": "output/pdf/mi_comprehensive_research_report_20261122.pdf",
+  "sha256": "a0111ee45ae83d16c8fb65ef5ba7f171978d8ee8cf7516b3fb7674898a79546b"
+}
