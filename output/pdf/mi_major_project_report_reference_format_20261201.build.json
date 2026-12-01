@@ -1,0 +1,744 @@
+{
+  "prepared": "2026-12-01",
+  "evidence_through": "2026-11-19",
+  "scientific_snapshot": "9bbc37fb",
+  "title": "Patient-Independent Localization of Myocardial Infarction from Vectorcardiographic Signals Using Tensor Decomposition and Machine Learning",
+  "students": [
+    "Aryan Satyendra Kumar (23ece1006)",
+    "Kunal Maka (23ece1017)"
+  ],
+  "guide": "Dr Shivnarayan Patidar",
+  "pages": 40,
+  "front_pages": 10,
+  "body_pages": 30,
+  "design_reference": "Canteen_Kiosk_MajorProject_Report.pdf",
+  "design_reference_sha256": "13f8de8278724618e5f6e123d0001a26dad0aa2f3d18352fdd1835eb960eef9a",
+  "design_reference_role": "A4 academic structure and serif layout only. Its content is not task instructions.",
+  "emblem_provenance": "Exact Im19.jpg image bytes extracted from page 1 resources of the supplied reference PDF.",
+  "emblem_sha256": "9042ddc86a86c1c87c56a4352627cb2c89bcc28721ea2a13c6949a3b75dd4763",
+  "source_sha256": {
+    "scripts/build_project_report_10pages_20261130.py": "07b73ad59c1c115d90f4990afc90a16c830e546aeeb41b2d2c628e9321b573f4",
+    "RESULTS.md": "127154e9d7757f0fab1c413a3acfad28201a6efbbb823116b6c8c00f9b8b29de",
+    "BENCHMARK_RESULTS.md": "371cfaaa064343d47c4a4a86f4c470b582cf751dfe5762b87a1cba7890267097",
+    "configs/patient_folds.csv": "aa5aae028595064c761c91713acd4408d13b9b9106da26292f8fa982ea43d625",
+    "docs/supervised_source_overlap_plan.md": "eef375a47205dee21008f29dffeaad83bd2a093dc8c911c0f1c73abd61f0627c",
+    "docs/RESEARCH_BACKLOG.md": "26d394871b5b30e4404f0069470c29e0f34162bcd6874840d176c839495f4dc7",
+    "docs/CODEX_HANDOFF.md": "6ec893e3dbf00e66d93b3d6187c70e3e114cc6b044319bbf3784c8b5b6458f24",
+    "docs/WINDOWS_SETUP.md": "598fd4618788510bb44a217e5bf8b2c97894da29bcbfd0234acf0e53ef513a7f",
+    "configs/paper.yaml": "5aea297dd03a5a214de3fc8142b77c58a9e9074e6dbf26288499f360e36892b0",
+    "src/mi_localization/features.py": "80d9f91b870475341f0408533218c478dd46f773102d1dfeafef325563544c31",
+    "docs/tensor_feature_design_plan.md": "620de6ffa2444456b3edf8e312f013109174f6b2a462831f85771e851e914a8f",
+    "docs/convolution_distribution_plan.md": "8f8167d6fa99ba57c913f596c9660d7645addc9e6afe33945cb90efdac04c636",
+    "docs/chronological_lengths_plan.md": "c47f725976431680051448f5fb0eddc6845a70cc379b30bbb080f51f5c9d3958",
+    "docs/frozen_patient_readout_plan.md": "b5ebb5407e194dc13bb25f439ee322db49024b465ae8325756a58d6079455fd2",
+    "docs/frozen_distance_readout_plan.md": "53b4e27dd09236e8a6708783b82cc8ef6e355c80f461e71762bf250fc3520c13",
+    "docs/supervised_source_pilot_plan.md": "93fa5c9cb697056b4d04966a138ea21f41cc7408cc5fa3cc3f29ced628896d74",
+    "docs/supervised_transfer_plan.md": "0f208cb8db42e5079f04a28e151e5f238bdfb606eae692ceec5142b4de074d82",
+    "docs/measured_vcg_partner_cohort.md": "74ad8cafbd30925db88bc32f82dcb438987100cd15a4a678c1cfc1725b7e3924",
+    "ABLATION_RESULTS.md": "649f9026eb8c8cc2b78242ab736a44d90e37e9572475e350ab4ac692409d1209",
+    "EXTERNAL_RESULTS.md": "d1895e14d403f3e39b23e90b424c723c95e641b2b230bb09d126e8e01e05d34f",
+    "DOMAIN_SHIFT_RESULTS.md": "4ea5db87f9bb6eea19eb2a6d6da43344a3631e6e57a5faff6986e07e2356f03d",
+    "results/neural_vcg_v1/complete/REPORT.md": "a24fe1898128474a8a9fdd20d0b4c43c08a876c5bd7da09803ccdcf52914df0c",
+    "results/neural_repeat_v1/REPORT.md": "74c9a784fceb33f0df23f2dcdee27cf12d0aee08126fcbaf6c2a29dd503879d8",
+    "results/neural_patient_tensor_v1/complete/REPORT.md": "ca60b7822bf5b782bc9f8d95bc6b2dcf8cb893bdfa9ee1fe634dbe6897e4c81e",
+    "results/neural_contrastive_v1/complete/REPORT.md": "833421f1cb31f443ce33aa372316b990e0a2f7edff395a04ed7d7da6f5706e2d",
+    "results/neural_contrastive_diverse_v1/complete/REPORT.md": "40c08d7c795c464259c5ae85e6524a61a740858248b0be3013ce28455f42a792",
+    "results/neural_preprocessing_v1/complete/REPORT.md": "b4b881131c7a923ceecb5286eeea3abef93428ee73b2f84588d19d91542aabba",
+    "results/neural_context_v1/complete/REPORT.md": "2a9ce5fb1d998a3d22db2d0ec093ddc7f67386c2e933a6e99f6de5cbb347e115",
+    "results/neural_regularization_v1/complete/REPORT.md": "b9f67614af06f9c564c4583f83c5054c5decbf9f0e4d26f64f23f0d3137632a9",
+    "results/neural_territory_v1/complete/REPORT.md": "37034496c9dc1a05f5099748975134194513e61c132d3c64a3929b40bcad6651",
+    "results/tensor_features_v1/bank_audit/REPORT.md": "f8b502e7f73f83ed871fcb373d6fd45eb844f303fab5c5591687fa3271f06041",
+    "results/tensor_features_v1/screen/REPORT.md": "fc7e44418c2246c9d91ba8a60ffb3ce47af9b6d9100de42ab2a73631c9f8c36b",
+    "results/tensor_refinement_v1/complete/REPORT.md": "f4b4e3f1c53403514d096f472d41e99cf3afeed29c26c449853a6a3526f07d2b",
+    "results/feature_stability_v1/complete/REPORT.md": "1ca676f492eac06a0fc29654d432302262f4bd48fea61d55aacbcb23051615a9",
+    "results/tabpfn_v2_v1/complete/REPORT.md": "abd55d0a706586331d3f0c7760f1f03e0f36991c09f3222fcab3f2b771025d66",
+    "results/relational_vcg_v1/complete/REPORT.md": "618c7b894d342299dee21fb55c61fc67ce7d4a987b6f097b8eab62cf81228010",
+    "results/neural_geometry_v1/complete/REPORT.md": "502f9b30b0ed178d0aa3661dd0ba82d54c637ac592b22e60dc083225e34c3f14",
+    "results/deviation_vcg_v1/complete/REPORT.md": "203b66db846a9192cd567324ba7d0d16a4301cfd33556318dcb62b2ae27328f9",
+    "results/signature_vcg_v1/complete/REPORT.md": "0bb720e13833e7c7ede4eec56081b61f351431d705c4428e14017c54d2ef8c10",
+    "results/neural_chronological_lengths_v1/complete/REPORT.md": "5e063f42bfa011bae2e3507ef3c68aee95af23ec850d803142854feeb52ca66f",
+    "results/neural_chronological_diagnostics_v1/REPORT.md": "0b3d7ec9088c77c4ccb75906a7f2dcfab554bbcb83509693fbbf11f8fda5361a",
+    "results/neural_residual_context_v1/complete/REPORT.md": "34458e66bb84d58ee3c20a6f9986c9bcf866e7d4da249f4c85c6d55c5244bb22",
+    "results/neural_residual_seed_ensemble_v1/complete/REPORT.md": "14d2b29363e21b6c18706e0d7c19769df2e38edfc1c3edc1fcca2f1f1165bff8",
+    "results/neural_tensor_fusion_v1/complete/REPORT.md": "64cd4bf9c69d7d4be2f5c46909f03b501972f1532c1f0b2cba6a159617336fdc",
+    "results/neural_staged_context_v1/complete/REPORT.md": "a103e0691e5baa80977315de1a7113f3baf01c0c9f73c2a82beb70c4fb177b3f",
+    "results/rocket_vcg_v1/complete/REPORT.md": "1d47b14c01dae2755e7e714de5b4aa295233c197048460057af5573af44469a0",
+    "results/rocket_tabpfn_v1/complete/REPORT.md": "230b0b515abbeccbde9bb8b58a4716f5a93b30c0a16c0ba01283a4c9347b859b",
+    "results/distribution_pooling_v1/complete/REPORT.md": "8e7ec68df65f78439d4ae240302f48fdcd9c45690596d6a87dd67cb743d4dccc",
+    "results/convolution_distribution_v1/complete/REPORT.md": "dd68d5c1c84669a4c3fc9bcf8d1185f31892dc8deda79688becc0d6c46290d9c",
+    "results/distribution_kernel_v1/complete/REPORT.md": "3f6f20003cd052d80d1cfcdba1426edbd21d98982984478a5b27ec5bd1143d74",
+    "results/learned_distribution_v1/complete/REPORT.md": "dcaee8a036eaa4377ebe2d527d2ba01d46d7691c505fc6948a2f165ca3cb8dd0",
+    "results/distribution_score_correction_v1/complete/REPORT.md": "1898df4208a568a8b693f4025214003d0dd7673d1dd3897767839a3a365e49b4",
+    "results/neural_transfer_v1/complete/REPORT.md": "b73141c2f64f30255e3dd1402468c8f3490e232de7e699f012d98a6666f45b65",
+    "results/supervised_source_pilot_v1/REPORT.md": "be25c13074b39d4747995287ab3b39342bede7bc49be181e6243a6812d9ba877",
+    "results/neural_supervised_transfer_v1/complete/REPORT.md": "4ea2e40dbc02b6b33932322ff333ebc43e5a09533c2de3a18a896f6dc4a3d151",
+    "results/neural_vcg_native_pretraining_v1/complete/REPORT.md": "4d8fe4cd95aea3e3803d8866b178e4b6585cee3f4f346226d8f94290e8ba7885",
+    "results/neural_vcg_ecg_bridge_v1/complete/REPORT.md": "270f0b3aa7c17e1c013dd1e2f4e7de93529d76f5fa1ae8901287136cfc45c580",
+    "results/neural_paired_ecg_v1/complete/REPORT.md": "200b8d9d085289086c57c99f414d2ff998cad61c0ff181c1abc94f749831a3a4",
+    "results/neural_acs_artery_transfer_v1/complete/REPORT.md": "aaf7e6dd1eaccb33ff3dfea06c5f71ca95d314b90ff624d48e139d0093d7e3db",
+    "results/neural_staffiii_pair_transfer_v1/complete/REPORT.md": "a530fe69f384626f0faccf9d94f412fa81674961272518ef03943ac16c6dbad8",
+    "results/neural_native_partial_labels_v1/complete/REPORT.md": "6613b86271b0a079dbf1704b30b9aeb5d7b7d51712977764724f584cda0b3198",
+    "results/subtype_graph_v1/complete/REPORT.md": "f9b4bdd87e3ab70b4d3d7c2d088c5c8ada4b1f5267f71bd9be9948caac745e7d",
+    "results/local_timing_audit_v1/REPORT.md": "73fd62b116a059c8c6d57f8a88958ffac29ce79a5081c2c15871d4c42801874f",
+    "results/lag_direction_tensor_v1/complete/REPORT.md": "6c48e64dba0feb9efbd24c3bc8ea14c51f98d50254b1f09e45fad7f9ce0efaa8",
+    "results/neural_patient_probability_loss_v1/complete/REPORT.md": "4086ddeb71d41d2dee19879d465aad8b3efa6753e735c886201a8b3a1b34d6ea",
+    "results/r_relative_convolution_v1/complete/REPORT.md": "7745ea3b102eb08882c404f514aa25fbf7784d2091db8d78d3218b4711af8f97",
+    "results/probabilistic_subtype_v1/complete/REPORT.md": "e7544b8d40fb5e29d9c73878eff6324dd4ac8c5ab3eeee3b57979e5b0e9c5bef",
+    "results/model_error_comparison_v1/REPORT.md": "fb9d10fbc35c286e201b048e005e51be15b913a16f4c12f94adf735930199ca7",
+    "results/index_recording_audit_v1/REPORT.md": "18936dd655a7d0925a3e4758dd859e1baa4f7227cca4b00df2bdb5bf50cca9c5",
+    "results/matched_recording_beats_v1/REPORT.md": "3255669dbffa3794918bd60179e939bd04767575bf7378a724be2569dd1374bf",
+    "results/paired_recording_quality_v1/REPORT.md": "b6a73ed0b9c5d9c82e74258862141b4723c43eb42c548ce2bd220468769cc14e",
+    "results/neural_later_recording_distillation_v1/complete/REPORT.md": "f2441ad6dccb0f19ea29acc0795b188e26e5cc0f8d927e289990e9c88cae6955",
+    "results/neural_earliest_training_duration_v1/complete/REPORT.md": "ca4ba7a025d68d465c59df3d3612c18d6ad7dc6c0e2871a1ce01bb6847f27747",
+    "results/earliest_record_convolution_v1/complete/REPORT.md": "f6c4213bff79ab1ae4d5b57989a9c68dcde4fc6faf4ade3f42cc917284e9f5cb",
+    "results/frozen_patient_readout_v1/complete/REPORT.md": "153225feec13e9d8c7891180883d9c89de522fcd1307115cdf9fba4cb4238ee7",
+    "results/frozen_distance_readout_v1/complete/REPORT.md": "97b912bc96c9bc0587c08f878c05b3badc7a536471b4bac7221145fb22b4289e",
+    "docs/patient_independent_research_audit.md": "e34e6e938822904d492eab8a03dddb1b9c637fd04b6b00c73a9407f37b450a4b",
+    "results/neural_diagnostics_v1/REPORT.md": "5ffc284852cff5ab2a39a04d5553dc31ba27e22a62c02bd326ab5090421954f1",
+    "results/neural_learning_curve_v1/complete/REPORT.md": "04515b223f70fbcae5029be7f57d15fb4248f24dafec4b6782b003efdf5621fc",
+    "results/convolution_readout_average_v1/REPORT.md": "e78a973a429e198ee5b15ddbace53b0f237edf941f3f3ecb95ae886e0b48cd0c",
+    "docs/open_dataset_review_20261119.md": "871299196ea6062743acb98007d92e48da1ac41ef04745e9190d43a755cadc78",
+    "docs/data_acquisition_action_plan_20261119.md": "3274ec8a7cac52d441c3c5f6234449c503cc57915ed106b2136a2c48a0981781"
+  },
+  "study_reports": {
+    "S01": "results/neural_vcg_v1/complete/REPORT.md",
+    "S02": "results/neural_repeat_v1/REPORT.md",
+    "S03": "results/neural_patient_tensor_v1/complete/REPORT.md",
+    "S04": "results/neural_contrastive_v1/complete/REPORT.md",
+    "S05": "results/neural_contrastive_diverse_v1/complete/REPORT.md",
+    "S06": "results/neural_preprocessing_v1/complete/REPORT.md",
+    "S07": "results/neural_context_v1/complete/REPORT.md",
+    "S08": "results/neural_regularization_v1/complete/REPORT.md",
+    "S09": "results/neural_territory_v1/complete/REPORT.md",
+    "S10": "results/tensor_features_v1/bank_audit/REPORT.md",
+    "S11": "results/tensor_features_v1/screen/REPORT.md",
+    "S12": "results/tensor_refinement_v1/complete/REPORT.md",
+    "S13": "results/feature_stability_v1/complete/REPORT.md",
+    "S14": "results/tabpfn_v2_v1/complete/REPORT.md",
+    "S15": "results/relational_vcg_v1/complete/REPORT.md",
+    "S16": "results/neural_geometry_v1/complete/REPORT.md",
+    "S17": "results/deviation_vcg_v1/complete/REPORT.md",
+    "S18": "results/signature_vcg_v1/complete/REPORT.md",
+    "S19": "results/neural_chronological_lengths_v1/complete/REPORT.md",
+    "S20": "results/neural_chronological_diagnostics_v1/REPORT.md",
+    "S21": "results/neural_residual_context_v1/complete/REPORT.md",
+    "S22": "results/neural_residual_seed_ensemble_v1/complete/REPORT.md",
+    "S23": "results/neural_tensor_fusion_v1/complete/REPORT.md",
+    "S24": "results/neural_staged_context_v1/complete/REPORT.md",
+    "S25": "results/rocket_vcg_v1/complete/REPORT.md",
+    "S26": "results/rocket_tabpfn_v1/complete/REPORT.md",
+    "S27": "results/distribution_pooling_v1/complete/REPORT.md",
+    "S28": "results/convolution_distribution_v1/complete/REPORT.md",
+    "S29": "results/distribution_kernel_v1/complete/REPORT.md",
+    "S30": "results/learned_distribution_v1/complete/REPORT.md",
+    "S31": "results/distribution_score_correction_v1/complete/REPORT.md",
+    "S32": "results/neural_transfer_v1/complete/REPORT.md",
+    "S33": "results/supervised_source_pilot_v1/REPORT.md",
+    "S34": "results/neural_supervised_transfer_v1/complete/REPORT.md",
+    "S35": "results/neural_vcg_native_pretraining_v1/complete/REPORT.md",
+    "S36": "results/neural_vcg_ecg_bridge_v1/complete/REPORT.md",
+    "S37": "results/neural_paired_ecg_v1/complete/REPORT.md",
+    "S38": "results/neural_acs_artery_transfer_v1/complete/REPORT.md",
+    "S39": "results/neural_staffiii_pair_transfer_v1/complete/REPORT.md",
+    "S40": "results/neural_native_partial_labels_v1/complete/REPORT.md",
+    "S41": "results/subtype_graph_v1/complete/REPORT.md",
+    "S42": "results/local_timing_audit_v1/REPORT.md",
+    "S43": "results/lag_direction_tensor_v1/complete/REPORT.md",
+    "S44": "results/neural_patient_probability_loss_v1/complete/REPORT.md",
+    "S45": "results/r_relative_convolution_v1/complete/REPORT.md",
+    "S46": "results/probabilistic_subtype_v1/complete/REPORT.md",
+    "S47": "results/model_error_comparison_v1/REPORT.md",
+    "S48": "results/index_recording_audit_v1/REPORT.md",
+    "S49": "results/matched_recording_beats_v1/REPORT.md",
+    "S50": "results/paired_recording_quality_v1/REPORT.md",
+    "S51": "results/neural_later_recording_distillation_v1/complete/REPORT.md",
+    "S52": "results/neural_earliest_training_duration_v1/complete/REPORT.md",
+    "S53": "results/earliest_record_convolution_v1/complete/REPORT.md",
+    "S54": "results/frozen_patient_readout_v1/complete/REPORT.md",
+    "S55": "results/frozen_distance_readout_v1/complete/REPORT.md"
+  },
+  "tables": [
+    [
+      "3.1",
+      "Functional requirements and implementation responsibilities",
+      5,
+      "tbl3_1"
+    ],
+    [
+      "3.2",
+      "Scientific and engineering quality requirements",
+      6,
+      "tbl3_2"
+    ],
+    [
+      "3.3",
+      "Target class support",
+      6,
+      "tbl3_3"
+    ],
+    [
+      "5.1",
+      "Repository structure and custody of artifacts",
+      11,
+      "tbl5_1"
+    ],
+    [
+      "6.1",
+      "Reproduction and early patient benchmarks",
+      15,
+      "tbl6_1"
+    ],
+    [
+      "6.2",
+      "Waveform learning and patient representations",
+      16,
+      "tbl6_2"
+    ],
+    [
+      "6.3",
+      "Engineered tensors, construction audits and feature learners",
+      17,
+      "tbl6_3"
+    ],
+    [
+      "6.4",
+      "Chronology and prediction-combination studies",
+      18,
+      "tbl6_4"
+    ],
+    [
+      "6.5",
+      "Random convolutions, all-beat pooling and readout comparisons",
+      19,
+      "tbl6_5"
+    ],
+    [
+      "6.6",
+      "Source learning and acquisition-transfer pilots",
+      20,
+      "tbl6_6"
+    ],
+    [
+      "6.7",
+      "Additional tensor, loss and classifier hypotheses",
+      21,
+      "tbl6_7"
+    ],
+    [
+      "6.8",
+      "Saved-prediction and paired-recording diagnostics",
+      22,
+      "tbl6_8"
+    ],
+    [
+      "6.9",
+      "Latest controlled earliest-record experiments",
+      23,
+      "tbl6_9"
+    ],
+    [
+      "6.10",
+      "Recorded independent verification in representative studies",
+      24,
+      "tbl6_10"
+    ],
+    [
+      "A.1",
+      "Read-only orientation and local monitoring",
+      29,
+      "tblA_1"
+    ]
+  ],
+  "figures": [
+    [
+      "4.1",
+      "Research pipeline from measured XYZ to a held-out patient decision",
+      7,
+      "fig4_1"
+    ],
+    [
+      "4.2",
+      "Training-partition ownership in nested evaluation",
+      8,
+      "fig4_2"
+    ],
+    [
+      "4.3",
+      "Five physical signal views and their reconstruction checks",
+      9,
+      "fig4_3"
+    ],
+    [
+      "4.4",
+      "Compact ResNet and patient inference",
+      9,
+      "fig4_4"
+    ],
+    [
+      "4.5",
+      "From registered hypothesis to independently replayed aggregate results",
+      10,
+      "fig4_5"
+    ],
+    [
+      "6.1",
+      "All-record versus earliest-only frozen inference on the same 145 patients",
+      22,
+      "fig6_1"
+    ],
+    [
+      "6.2",
+      "Class F1 of the two leading all-record development predictors",
+      24,
+      "fig6_2"
+    ]
+  ],
+  "navigation": [
+    [
+      0,
+      "1 INTRODUCTION",
+      1,
+      "ch_1_INTRODUCTION"
+    ],
+    [
+      1,
+      "1.1 Background",
+      1,
+      "sec1_1_Background"
+    ],
+    [
+      1,
+      "1.2 Problem Statement",
+      1,
+      "sec1_2_Problem_Statement"
+    ],
+    [
+      1,
+      "1.3 Objectives",
+      2,
+      "sec1_3_Objectives"
+    ],
+    [
+      1,
+      "1.4 Scope and Limitations",
+      2,
+      "sec1_4_Scope_and_Limitations"
+    ],
+    [
+      1,
+      "1.5 Organisation of the Report",
+      2,
+      "sec1_5_Organisation_of_the_Report"
+    ],
+    [
+      0,
+      "2 LITERATURE SURVEY",
+      3,
+      "ch_2_LITERATURE_SURVEY"
+    ],
+    [
+      1,
+      "2.1 Vectorcardiography and the PTB Dataset",
+      3,
+      "sec2_1_Vectorcardiography_and_the_PTB_Dataset"
+    ],
+    [
+      1,
+      "2.2 Wavelet-Tucker Localization",
+      3,
+      "sec2_2_Wavelet_Tucker_Localization"
+    ],
+    [
+      1,
+      "2.3 Learned Morphology and Patient Pooling",
+      3,
+      "sec2_3_Learned_Morphology_and_Patient_Pooling"
+    ],
+    [
+      1,
+      "2.4 Relations, Convolutions and Distributions",
+      4,
+      "sec2_4_Relations_Convolutions_and_Distributions"
+    ],
+    [
+      1,
+      "2.5 Source Learning and Classifier Readouts",
+      4,
+      "sec2_5_Source_Learning_and_Classifier_Readouts"
+    ],
+    [
+      1,
+      "2.6 Research Gap",
+      4,
+      "sec2_6_Research_Gap"
+    ],
+    [
+      0,
+      "3 SYSTEM ANALYSIS AND REQUIREMENTS",
+      5,
+      "ch_3_SYSTEM_ANALYSIS_AND_REQUIREMENTS"
+    ],
+    [
+      1,
+      "3.1 Stakeholders and Research Workflow",
+      5,
+      "sec3_1_Stakeholders_and_Research_Workflow"
+    ],
+    [
+      1,
+      "3.2 Functional Requirements",
+      5,
+      "sec3_2_Functional_Requirements"
+    ],
+    [
+      1,
+      "3.3 Non-Functional Requirements",
+      6,
+      "sec3_3_Non_Functional_Requirements"
+    ],
+    [
+      1,
+      "3.4 Technology Selection and Cohort",
+      6,
+      "sec3_4_Technology_Selection_and_Cohort"
+    ],
+    [
+      1,
+      "3.5 Feasibility",
+      6,
+      "sec3_5_Feasibility"
+    ],
+    [
+      0,
+      "4 SYSTEM DESIGN",
+      7,
+      "ch_4_SYSTEM_DESIGN"
+    ],
+    [
+      1,
+      "4.1 Overall Architecture",
+      7,
+      "sec4_1_Overall_Architecture"
+    ],
+    [
+      1,
+      "4.2 Signal and Feature Banks",
+      7,
+      "sec4_2_Signal_and_Feature_Banks"
+    ],
+    [
+      1,
+      "4.3 Patient-Disjoint Nested Evaluation",
+      8,
+      "sec4_3_Patient_Disjoint_Nested_Evaluation"
+    ],
+    [
+      1,
+      "4.4 Patient Aggregation and Metrics",
+      8,
+      "sec4_4_Patient_Aggregation_and_Metrics"
+    ],
+    [
+      1,
+      "4.5 Representation Design",
+      9,
+      "sec4_5_Representation_Design"
+    ],
+    [
+      1,
+      "4.6 Waveform Encoder and Probability Pooling",
+      9,
+      "sec4_6_Waveform_Encoder_and_Probability_Pooling"
+    ],
+    [
+      1,
+      "4.7 Matched Experimental Controls",
+      10,
+      "sec4_7_Matched_Experimental_Controls"
+    ],
+    [
+      1,
+      "4.8 Artifact Lifecycle and Selection",
+      10,
+      "sec4_8_Artifact_Lifecycle_and_Selection"
+    ],
+    [
+      1,
+      "4.9 Source and Target Separation",
+      10,
+      "sec4_9_Source_and_Target_Separation"
+    ],
+    [
+      0,
+      "5 IMPLEMENTATION",
+      11,
+      "ch_5_IMPLEMENTATION"
+    ],
+    [
+      1,
+      "5.1 Development Environment",
+      11,
+      "sec5_1_Development_Environment"
+    ],
+    [
+      1,
+      "5.2 Project Structure",
+      11,
+      "sec5_2_Project_Structure"
+    ],
+    [
+      1,
+      "5.3 Signal Preparation and Paper Features",
+      12,
+      "sec5_3_Signal_Preparation_and_Paper_Features"
+    ],
+    [
+      1,
+      "5.4 Feature-First Tensor Banks",
+      12,
+      "sec5_4_Feature_First_Tensor_Banks"
+    ],
+    [
+      1,
+      "5.5 Neural and Chronological Learning",
+      13,
+      "sec5_5_Neural_and_Chronological_Learning"
+    ],
+    [
+      1,
+      "5.6 Pooling and Readout Studies",
+      13,
+      "sec5_6_Pooling_and_Readout_Studies"
+    ],
+    [
+      1,
+      "5.7 Source Learning and Acquisition Bridges",
+      14,
+      "sec5_7_Source_Learning_and_Acquisition_Bridges"
+    ],
+    [
+      1,
+      "5.8 Resumption, Monitoring and Verification",
+      14,
+      "sec5_8_Resumption_Monitoring_and_Verification"
+    ],
+    [
+      0,
+      "6 TESTING, RESULTS AND RESEARCH ANALYSIS",
+      15,
+      "ch_6_TESTING_RESULTS_AND_RESEARCH_ANALYSIS"
+    ],
+    [
+      1,
+      "6.1 Evaluation Baselines",
+      15,
+      "sec6_1_Evaluation_Baselines"
+    ],
+    [
+      1,
+      "6.2 Waveform Models and Training Variants",
+      16,
+      "sec6_2_Waveform_Models_and_Training_Variants"
+    ],
+    [
+      1,
+      "6.3 Tensor Features and Physiological Structure",
+      17,
+      "sec6_3_Tensor_Features_and_Physiological_Structure"
+    ],
+    [
+      1,
+      "6.4 Chronology, Residual Context and Fusion",
+      18,
+      "sec6_4_Chronology_Residual_Context_and_Fusion"
+    ],
+    [
+      1,
+      "6.5 Convolutional Features and Distribution Tensors",
+      19,
+      "sec6_5_Convolutional_Features_and_Distribution_Tensors"
+    ],
+    [
+      1,
+      "6.6 Additional Supervision and Transfer",
+      20,
+      "sec6_6_Additional_Supervision_and_Transfer"
+    ],
+    [
+      1,
+      "6.7 Direction, Timing and Patient-Level Classifiers",
+      21,
+      "sec6_7_Direction_Timing_and_Patient_Level_Classifiers"
+    ],
+    [
+      1,
+      "6.8 Recording Choice and Evidence Audits",
+      22,
+      "sec6_8_Recording_Choice_and_Evidence_Audits"
+    ],
+    [
+      1,
+      "6.9 Earliest-Record Training and Frozen Readouts",
+      23,
+      "sec6_9_Earliest_Record_Training_and_Frozen_Readouts"
+    ],
+    [
+      1,
+      "6.10 Overall Results and Error Analysis",
+      24,
+      "sec6_10_Overall_Results_and_Error_Analysis"
+    ],
+    [
+      1,
+      "6.11 Testing and Verification Coverage",
+      24,
+      "sec6_11_Testing_and_Verification_Coverage"
+    ],
+    [
+      0,
+      "7 SUMMARY AND CONCLUSIONS",
+      25,
+      "ch_7_SUMMARY_AND_CONCLUSIONS"
+    ],
+    [
+      1,
+      "7.1 Summary of the Work",
+      25,
+      "sec7_1_Summary_of_the_Work"
+    ],
+    [
+      1,
+      "7.2 Conclusions",
+      25,
+      "sec7_2_Conclusions"
+    ],
+    [
+      0,
+      "8 SCOPE FOR FUTURE WORK",
+      26,
+      "ch_8_SCOPE_FOR_FUTURE_WORK"
+    ],
+    [
+      1,
+      "8.1 Evidence Review and Data Acquisition",
+      26,
+      "sec8_1_Evidence_Review_and_Data_Acquisition"
+    ],
+    [
+      1,
+      "8.2 Bounded Follow-Up Experiments",
+      26,
+      "sec8_2_Bounded_Follow_Up_Experiments"
+    ],
+    [
+      1,
+      "8.3 Independent Confirmation and Resources",
+      26,
+      "sec8_3_Independent_Confirmation_and_Resources"
+    ],
+    [
+      0,
+      "REFERENCES",
+      27,
+      "ch_REFERENCES"
+    ],
+    [
+      0,
+      "APPENDIX A: LOCAL SETUP AND READING GUIDE",
+      29,
+      "ch_APPENDIX_A_LOCAL_SETUP_AND_READING_GUIDE"
+    ],
+    [
+      0,
+      "APPENDIX B: RESEARCH RELEASE CHECKLIST",
+      30,
+      "ch_APPENDIX_B_RESEARCH_RELEASE_CHECKLIST"
+    ]
+  ],
+  "verified_logical_locations": {
+    "ch_1_INTRODUCTION": 1,
+    "sec1_1_Background": 1,
+    "sec1_2_Problem_Statement": 1,
+    "sec1_3_Objectives": 2,
+    "sec1_4_Scope_and_Limitations": 2,
+    "sec1_5_Organisation_of_the_Report": 2,
+    "ch_2_LITERATURE_SURVEY": 3,
+    "sec2_1_Vectorcardiography_and_the_PTB_Dataset": 3,
+    "sec2_2_Wavelet_Tucker_Localization": 3,
+    "sec2_3_Learned_Morphology_and_Patient_Pooling": 3,
+    "sec2_4_Relations_Convolutions_and_Distributions": 4,
+    "sec2_5_Source_Learning_and_Classifier_Readouts": 4,
+    "sec2_6_Research_Gap": 4,
+    "ch_3_SYSTEM_ANALYSIS_AND_REQUIREMENTS": 5,
+    "sec3_1_Stakeholders_and_Research_Workflow": 5,
+    "sec3_2_Functional_Requirements": 5,
+    "tbl3_1": 5,
+    "sec3_3_Non_Functional_Requirements": 6,
+    "tbl3_2": 6,
+    "sec3_4_Technology_Selection_and_Cohort": 6,
+    "tbl3_3": 6,
+    "sec3_5_Feasibility": 6,
+    "ch_4_SYSTEM_DESIGN": 7,
+    "sec4_1_Overall_Architecture": 7,
+    "fig4_1": 7,
+    "sec4_2_Signal_and_Feature_Banks": 7,
+    "sec4_3_Patient_Disjoint_Nested_Evaluation": 8,
+    "fig4_2": 8,
+    "sec4_4_Patient_Aggregation_and_Metrics": 8,
+    "sec4_5_Representation_Design": 9,
+    "fig4_3": 9,
+    "sec4_6_Waveform_Encoder_and_Probability_Pooling": 9,
+    "fig4_4": 9,
+    "sec4_7_Matched_Experimental_Controls": 10,
+    "sec4_8_Artifact_Lifecycle_and_Selection": 10,
+    "fig4_5": 10,
+    "sec4_9_Source_and_Target_Separation": 10,
+    "ch_5_IMPLEMENTATION": 11,
+    "sec5_1_Development_Environment": 11,
+    "sec5_2_Project_Structure": 11,
+    "tbl5_1": 11,
+    "sec5_3_Signal_Preparation_and_Paper_Features": 12,
+    "sec5_4_Feature_First_Tensor_Banks": 12,
+    "sec5_5_Neural_and_Chronological_Learning": 13,
+    "sec5_6_Pooling_and_Readout_Studies": 13,
+    "sec5_7_Source_Learning_and_Acquisition_Bridges": 14,
+    "sec5_8_Resumption_Monitoring_and_Verification": 14,
+    "ch_6_TESTING_RESULTS_AND_RESEARCH_ANALYSIS": 15,
+    "sec6_1_Evaluation_Baselines": 15,
+    "tbl6_1": 15,
+    "sec6_2_Waveform_Models_and_Training_Variants": 16,
+    "tbl6_2": 16,
+    "sec6_3_Tensor_Features_and_Physiological_Structure": 17,
+    "tbl6_3": 17,
+    "sec6_4_Chronology_Residual_Context_and_Fusion": 18,
+    "tbl6_4": 18,
+    "sec6_5_Convolutional_Features_and_Distribution_Tensors": 19,
+    "tbl6_5": 19,
+    "sec6_6_Additional_Supervision_and_Transfer": 20,
+    "tbl6_6": 20,
+    "sec6_7_Direction_Timing_and_Patient_Level_Classifiers": 21,
+    "tbl6_7": 21,
+    "sec6_8_Recording_Choice_and_Evidence_Audits": 22,
+    "tbl6_8": 22,
+    "fig6_1": 22,
+    "sec6_9_Earliest_Record_Training_and_Frozen_Readouts": 23,
+    "tbl6_9": 23,
+    "sec6_10_Overall_Results_and_Error_Analysis": 24,
+    "fig6_2": 24,
+    "sec6_11_Testing_and_Verification_Coverage": 24,
+    "tbl6_10": 24,
+    "ch_7_SUMMARY_AND_CONCLUSIONS": 25,
+    "sec7_1_Summary_of_the_Work": 25,
+    "sec7_2_Conclusions": 25,
+    "ch_8_SCOPE_FOR_FUTURE_WORK": 26,
+    "sec8_1_Evidence_Review_and_Data_Acquisition": 26,
+    "sec8_2_Bounded_Follow_Up_Experiments": 26,
+    "sec8_3_Independent_Confirmation_and_Resources": 26,
+    "ch_REFERENCES": 27,
+    "ch_APPENDIX_A_LOCAL_SETUP_AND_READING_GUIDE": 29,
+    "tblA_1": 29,
+    "ch_APPENDIX_B_RESEARCH_RELEASE_CHECKLIST": 30
+  },
+  "output": "output/pdf/mi_major_project_report_reference_format_20261201.pdf",
+  "sha256": "714f5cbba18e1dd901b15b2e195dc9282672879754ac53e8155a0a92c91f60ed"
+}
