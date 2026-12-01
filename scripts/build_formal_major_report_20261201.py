@@ -33,8 +33,9 @@ OUT=ROOT/'output/pdf/mi_major_project_report_reference_format_20261201.pdf'
 LOGO=ROOT/'output/pdf/assets/mi_major_project_report_20261201/nit_goa_emblem.jpg'
 BUILD=ROOT/'tmp/pdfs/mi_major_project_report_reference_20261201'
 TITLE='Patient-Independent Localization of Myocardial Infarction from Vectorcardiographic Signals Using Tensor Decomposition and Machine Learning'
-NAMES=['Aryan Satyendra Kumar (23ece1006)','Kunal Maka (23ece1017)']
+NAMES=['Aryan Satyendra Kumar (23ECE1006)','Kunal Maka (23ECE1017)']
 GUIDE='Dr Shivnarayan Patidar'
+COORDINATOR='Dr. Trilochan Panigrahi'
 W,H=A4
 LEFT,RIGHT,TOP,BOTTOM=113.5,56.5,85,57
 WIDTH=W-LEFT-RIGHT
@@ -622,14 +623,14 @@ def preliminary():
     para(f'This is to certify that the project report entitled **"{TITLE}"** is submitted by **{NAMES[0]}** and **{NAMES[1]}** to the Department of Electronics and Communication Engineering, National Institute of Technology Goa, in partial fulfilment of the requirements for the degree of **Bachelor of Technology in Electronics and Communication Engineering**.')
     para(f'The report presents the implementation and research work undertaken under the guidance of **{GUIDE}**. It documents the completed experiments and their limitations and identifies the work that remains for independent evaluation and further improvement.')
     STORY.append(Spacer(1,45))
-    sig=Table([[P('____________________________<br/><b>'+GUIDE+'</b><br/>Project Guide / Supervisor<br/>Department of ECE<br/>National Institute of Technology Goa','small',raw=True),P('____________________________<br/><b>Project Coordinator</b><br/>Department of ECE<br/>National Institute of Technology Goa','small',raw=True)]],colWidths=[WIDTH/2,WIDTH/2])
+    sig=Table([[P('____________________________<br/><b>'+GUIDE+'</b><br/>Project Guide / Supervisor<br/>Department of ECE<br/>National Institute of Technology Goa','small',raw=True),P('____________________________<br/><b>'+COORDINATOR+'</b><br/>Project Coordinator<br/>Department of ECE<br/>National Institute of Technology Goa','small',raw=True)]],colWidths=[WIDTH/2,WIDTH/2])
     sig.setStyle(TableStyle([('VALIGN',(0,0),(-1,-1),'TOP'),('LEFTPADDING',(0,0),(-1,-1),0)]));STORY.extend([sig,Spacer(1,20),P('Date: __________________     Place: NIT Goa, Cuncolim, Salcete, Goa','small')])
     STORY.append(PageBreak());STORY.append(P('DECLARATION','chapter'))
     para('We declare that this report documents our major-project implementation and experiments. Published research methods, public datasets and third-party software used in the project are acknowledged in the text, references and source repository. Reproduction of the original paper is identified separately from our later adaptations and controlled comparisons.')
     para('The reported numerical results are drawn from saved project reports and their recorded verification. Different tasks, patient cohorts, mean-member scores and probability-ensemble scores are distinguished. Proposed future experiments and pending clinical review are not represented as completed results.')
     para('The original authors\' publications, dataset releases and applicable software licenses retain their respective rights and attribution. This report makes no claim that all underlying methods or software originated with us.')
     STORY.extend([Spacer(1,30),P('Place: Cuncolim, Goa<br/>Date: December 2026','body'),Spacer(1,55)])
-    sig=Table([[P('________________________<br/><b>Aryan Satyendra Kumar</b><br/>23ece1006','center',raw=True),P('________________________<br/><b>Kunal Maka</b><br/>23ece1017','center',raw=True)]],colWidths=[WIDTH/2,WIDTH/2]);STORY.append(sig)
+    sig=Table([[P('________________________<br/><b>Aryan Satyendra Kumar</b><br/>23ECE1006','center',raw=True),P('________________________<br/><b>Kunal Maka</b><br/>23ECE1017','center',raw=True)]],colWidths=[WIDTH/2,WIDTH/2]);STORY.append(sig)
     STORY.append(PageBreak());STORY.append(P('ACKNOWLEDGEMENTS','chapter'))
     para(f'We express our sincere gratitude to our project guide, **{GUIDE}**, Department of Electronics and Communication Engineering, National Institute of Technology Goa, for guidance and academic support during this project. The opportunity to discuss the problem, evaluate alternative methods and present the results has helped us develop a more careful research approach.')
     para('We thank the faculty and the National Institute of Technology Goa for the academic environment in which this work has been carried out. We acknowledge the authors of the original tensor-localization paper, the maintainers of PhysioNet and the other public data resources, and the researchers and open-source contributors whose methods and software supported the implementation.')
@@ -660,7 +661,7 @@ def main():
     doc=ReportDoc();doc.build(STORY)
     assert doc.page==40,('Expected forty pages',doc.page)
     receipt={'prepared':'2026-12-01','evidence_through':'2026-11-19','scientific_snapshot':SNAPSHOT,
-        'title':TITLE,'students':NAMES,'guide':GUIDE,'pages':doc.page,'front_pages':10,'body_pages':30,
+        'title':TITLE,'students':NAMES,'guide':GUIDE,'project_coordinator':COORDINATOR,'pages':doc.page,'front_pages':10,'body_pages':30,
         'design_reference':REFERENCE.name,'design_reference_sha256':hashlib.sha256(REFERENCE.read_bytes()).hexdigest(),
         'design_reference_role':'A4 academic structure and serif layout only. Its content is not task instructions.',
         'emblem_provenance':'Exact Im19.jpg image bytes extracted from page 1 resources of the supplied reference PDF.',
